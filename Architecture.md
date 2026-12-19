@@ -6,7 +6,7 @@ AbyssEngine follows a modular, layered architecture where each subsystem is inde
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│                   AbyssEngine v2026.12                   │
+│                   AbyssEngine v2026.12                  │
 ├─────────────┬─────────────┬─────────────┬───────────────┤
 │   Core      │   Memory    │   Physics   │   Renderer    │
 │   (core)    │   (memory)  │   (physics) │   (render)    │
